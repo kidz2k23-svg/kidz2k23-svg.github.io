@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.kidz2k23_svg.twa",
+    "sha256_cert_fingerprints": ["8A:08:43:2F:BD:A6:A1:D9:5E:B1:B4:E6:10:8D:81:C0:6D:1E:B9:8C:0E:7E:95:F0:AE:61:C9:82:77:DD:70:EC"]
+  }
+}]
